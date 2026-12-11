@@ -649,6 +649,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/SatwikMushini/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/SatwikMushini/LeetCode/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SatwikMushini/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SatwikMushini/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Search Tree
@@ -678,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/SatwikMushini/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/SatwikMushini/LeetCode/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SatwikMushini/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Enumeration
 |  |
@@ -698,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0526-beautiful-arrangement](https://github.com/SatwikMushini/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/SatwikMushini/LeetCode/tree/master/0784-letter-case-permutation) |
 | [1386-cinema-seat-allocation](https://github.com/SatwikMushini/LeetCode/tree/master/1386-cinema-seat-allocation) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/SatwikMushini/LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SatwikMushini/LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/SatwikMushini/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -757,6 +760,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/SatwikMushini/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/SatwikMushini/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SatwikMushini/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SatwikMushini/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/SatwikMushini/LeetCode/tree/master/2101-detonate-the-maximum-bombs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SatwikMushini/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -793,6 +797,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/SatwikMushini/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SatwikMushini/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1345-jump-game-iv](https://github.com/SatwikMushini/LeetCode/tree/master/1345-jump-game-iv) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SatwikMushini/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [2101-detonate-the-maximum-bombs](https://github.com/SatwikMushini/LeetCode/tree/master/2101-detonate-the-maximum-bombs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/SatwikMushini/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/SatwikMushini/LeetCode/tree/master/3310-remove-methods-from-project) |
